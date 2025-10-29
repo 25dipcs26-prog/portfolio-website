@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: antiquewhite;
+    text-align: center;
+}
+header{
+    background-color: grey;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    color: rgb(194, 225, 252);
+}
+.about h1{
+    margin: 0;
+    text-align: center;
+    background-color: rgb(214, 157, 83);
+}
+.achivement{
+    text-align: center;
+}
+table{
+    text-align: center;
+    border: 1px solid black;
+    text-align: center;
+    }
+.logo{
+    position: absolute;
+    left: 10%;
+    width: 100px;
+    height: auto;
+}
+footer{
+    background-color: rgb(121, 114, 114);
+    color: aliceblue;
+    padding: 1rem 0;
+    text-align: center;
+    display: bottom;
+}
